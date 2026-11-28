@@ -4,17 +4,17 @@
     "url": "https://shop.fonotrip.com",
     "icon": "https://icons.duckduckgo.com/ip3/shop.fonotrip.com.ico",
     "slug": "shop-fonotrip",
-    "status": "down",
-    "uptime": "92.87%",
-    "uptimeDay": "40.95%",
-    "uptimeWeek": "63.75%",
-    "uptimeMonth": "51.15%",
-    "uptimeYear": "88.82%",
-    "time": 786,
-    "timeDay": 484,
-    "timeWeek": 454,
-    "timeMonth": 700,
-    "timeYear": 757,
+    "status": "up",
+    "uptime": "92.83%",
+    "uptimeDay": "40.97%",
+    "uptimeWeek": "61.99%",
+    "uptimeMonth": "50.61%",
+    "uptimeYear": "88.76%",
+    "time": 787,
+    "timeDay": 569,
+    "timeWeek": 498,
+    "timeMonth": 705,
+    "timeYear": 756,
     "dailyMinutesDown": {
       "2026-08-15": 69,
       "2026-08-16": 27,
@@ -92,7 +92,7 @@
       "2026-11-22": 1378,
       "2026-11-26": 144,
       "2026-11-27": 874,
-      "2026-11-28": 546
+      "2026-11-28": 845
     }
   },
   {
@@ -141,7 +141,7 @@
     "timeDay": 416,
     "timeWeek": 432,
     "timeMonth": 460,
-    "timeYear": 508,
+    "timeYear": 505,
     "dailyMinutesDown": {
       "2025-12-13": 16,
       "2025-12-20": 1062,
@@ -171,7 +171,7 @@
     "timeDay": 447,
     "timeWeek": 553,
     "timeMonth": 554,
-    "timeYear": 844,
+    "timeYear": 843,
     "dailyMinutesDown": {
       "2025-12-13": 16,
       "2025-12-20": 1062,
@@ -241,7 +241,7 @@
     "timeDay": 160,
     "timeWeek": 179,
     "timeMonth": 189,
-    "timeYear": 860,
+    "timeYear": 854,
     "dailyMinutesDown": {
       "2025-12-15": 33,
       "2025-12-16": 104,
@@ -258,17 +258,17 @@
     "url": "https://msggw2.fonoempresa.com",
     "icon": "https://icons.duckduckgo.com/ip3/msggw2.fonoempresa.com.ico",
     "slug": "msgg-2",
-    "status": "down",
-    "uptime": "93.83%",
-    "uptimeDay": "41.62%",
-    "uptimeWeek": "26.20%",
-    "uptimeMonth": "45.18%",
-    "uptimeYear": "86.96%",
+    "status": "up",
+    "uptime": "93.80%",
+    "uptimeDay": "41.66%",
+    "uptimeWeek": "24.44%",
+    "uptimeMonth": "44.63%",
+    "uptimeYear": "86.90%",
     "time": 363,
-    "timeDay": 195,
-    "timeWeek": 228,
-    "timeMonth": 259,
-    "timeYear": 338,
+    "timeDay": 228,
+    "timeWeek": 238,
+    "timeMonth": 261,
+    "timeYear": 337,
     "dailyMinutesDown": {
       "2026-09-13": 261,
       "2026-09-14": 1282,
@@ -345,7 +345,7 @@
       "2026-11-24": 1440,
       "2026-11-27": 1037,
       "2026-11-26": 1294,
-      "2026-11-28": 536
+      "2026-11-28": 835
     }
   },
   {
@@ -353,15 +353,15 @@
     "url": "https://api2call.fonoempresa.com",
     "icon": "https://icons.duckduckgo.com/ip3/api2call.fonoempresa.com.ico",
     "slug": "api-2-call",
-    "status": "down",
-    "uptime": "70.45%",
-    "uptimeDay": "42.30%",
-    "uptimeWeek": "26.53%",
-    "uptimeMonth": "45.70%",
-    "uptimeYear": "70.45%",
+    "status": "up",
+    "uptime": "70.36%",
+    "uptimeDay": "42.34%",
+    "uptimeWeek": "24.78%",
+    "uptimeMonth": "45.14%",
+    "uptimeYear": "70.36%",
     "time": 330,
-    "timeDay": 237,
-    "timeWeek": 232,
+    "timeDay": 249,
+    "timeWeek": 241,
     "timeMonth": 241,
     "timeYear": 330,
     "dailyMinutesDown": {
@@ -440,7 +440,7 @@
       "2026-11-24": 1440,
       "2026-11-27": 1032,
       "2026-11-26": 1289,
-      "2026-11-28": 526
+      "2026-11-28": 825
     }
   },
   {
@@ -494,16 +494,16 @@
     "url": "https://helpdesk.magnustech.net",
     "icon": "https://icons.duckduckgo.com/ip3/helpdesk.magnustech.net.ico",
     "slug": "helpdesk-magnustech",
-    "status": "down",
-    "uptime": "94.55%",
-    "uptimeDay": "42.97%",
-    "uptimeWeek": "26.87%",
-    "uptimeMonth": "43.25%",
-    "uptimeYear": "88.69%",
+    "status": "up",
+    "uptime": "94.53%",
+    "uptimeDay": "43.01%",
+    "uptimeWeek": "25.12%",
+    "uptimeMonth": "42.68%",
+    "uptimeYear": "88.64%",
     "time": 616,
-    "timeDay": 512,
-    "timeWeek": 488,
-    "timeMonth": 581,
+    "timeDay": 486,
+    "timeWeek": 506,
+    "timeMonth": 579,
     "timeYear": 655,
     "dailyMinutesDown": {
       "2025-12-18": 28,
@@ -582,7 +582,7 @@
       "2026-11-24": 1440,
       "2026-11-27": 1027,
       "2026-11-26": 1284,
-      "2026-11-28": 516
+      "2026-11-28": 815
     }
   },
   {
@@ -590,15 +590,15 @@
     "url": "https://helpdesk.phlox.me",
     "icon": "https://icons.duckduckgo.com/ip3/helpdesk.phlox.me.ico",
     "slug": "helpdesk-phlox",
-    "status": "down",
-    "uptime": "96.20%",
-    "uptimeDay": "43.64%",
-    "uptimeWeek": "27.21%",
-    "uptimeMonth": "39.77%",
-    "uptimeYear": "92.39%",
-    "time": 729,
-    "timeDay": 595,
-    "timeWeek": 536,
+    "status": "up",
+    "uptime": "96.17%",
+    "uptimeDay": "43.68%",
+    "uptimeWeek": "25.45%",
+    "uptimeMonth": "39.19%",
+    "uptimeYear": "92.33%",
+    "time": 724,
+    "timeDay": 607,
+    "timeWeek": 543,
     "timeMonth": 602,
     "timeYear": 722,
     "dailyMinutesDown": {
@@ -660,7 +660,7 @@
       "2026-11-24": 1440,
       "2026-11-27": 1022,
       "2026-11-26": 1279,
-      "2026-11-28": 508
+      "2026-11-28": 806
     }
   }
 ]
