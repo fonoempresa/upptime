@@ -4,19 +4,18 @@
     "url": "https://shop.fonotrip.com",
     "icon": "https://icons.duckduckgo.com/ip3/shop.fonotrip.com.ico",
     "slug": "shop-fonotrip",
-    "status": "up",
-    "uptime": "92.86%",
-    "uptimeDay": "11.40%",
-    "uptimeWeek": "59.13%",
-    "uptimeMonth": "50.58%",
-    "uptimeYear": "88.80%",
+    "status": "down",
+    "uptime": "92.87%",
+    "uptimeDay": "40.95%",
+    "uptimeWeek": "63.75%",
+    "uptimeMonth": "51.15%",
+    "uptimeYear": "88.82%",
     "time": 786,
     "timeDay": 484,
     "timeWeek": 454,
     "timeMonth": 700,
     "timeYear": 757,
     "dailyMinutesDown": {
-      "2026-08-13": 88,
       "2026-08-15": 69,
       "2026-08-16": 27,
       "2026-08-18": 63,
@@ -93,7 +92,7 @@
       "2026-11-22": 1378,
       "2026-11-26": 144,
       "2026-11-27": 874,
-      "2026-11-28": 526
+      "2026-11-28": 546
     }
   },
   {
@@ -163,7 +162,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.fonotrip.com.ico",
     "slug": "waf-fonotrip",
     "status": "up",
-    "uptime": "97.26%",
+    "uptime": "97.27%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -259,19 +258,19 @@
     "url": "https://msggw2.fonoempresa.com",
     "icon": "https://icons.duckduckgo.com/ip3/msggw2.fonoempresa.com.ico",
     "slug": "msgg-2",
-    "status": "up",
-    "uptime": "93.77%",
-    "uptimeDay": "12.07%",
-    "uptimeWeek": "21.53%",
-    "uptimeMonth": "44.60%",
-    "uptimeYear": "86.86%",
+    "status": "down",
+    "uptime": "93.83%",
+    "uptimeDay": "41.62%",
+    "uptimeWeek": "26.20%",
+    "uptimeMonth": "45.18%",
+    "uptimeYear": "86.96%",
     "time": 363,
     "timeDay": 195,
     "timeWeek": 228,
     "timeMonth": 259,
     "timeYear": 338,
     "dailyMinutesDown": {
-      "2026-09-13": 811,
+      "2026-09-13": 261,
       "2026-09-14": 1282,
       "2026-09-16": 846,
       "2026-09-15": 1359,
@@ -346,7 +345,7 @@
       "2026-11-24": 1440,
       "2026-11-27": 1037,
       "2026-11-26": 1294,
-      "2026-11-28": 521
+      "2026-11-28": 536
     }
   },
   {
@@ -354,20 +353,19 @@
     "url": "https://api2call.fonoempresa.com",
     "icon": "https://icons.duckduckgo.com/ip3/api2call.fonoempresa.com.ico",
     "slug": "api-2-call",
-    "status": "up",
-    "uptime": "69.93%",
-    "uptimeDay": "12.75%",
-    "uptimeWeek": "21.82%",
-    "uptimeMonth": "45.13%",
-    "uptimeYear": "69.93%",
+    "status": "down",
+    "uptime": "70.45%",
+    "uptimeDay": "42.30%",
+    "uptimeWeek": "26.53%",
+    "uptimeMonth": "45.70%",
+    "uptimeYear": "70.45%",
     "time": 330,
     "timeDay": 237,
     "timeWeek": 232,
     "timeMonth": 241,
     "timeYear": 330,
     "dailyMinutesDown": {
-      "2026-09-13": 838,
-      "2026-09-12": 1051,
+      "2026-09-13": 797,
       "2026-09-14": 1277,
       "2026-09-16": 837,
       "2026-09-15": 1354,
@@ -442,7 +440,7 @@
       "2026-11-24": 1440,
       "2026-11-27": 1032,
       "2026-11-26": 1289,
-      "2026-11-28": 516
+      "2026-11-28": 526
     }
   },
   {
@@ -496,13 +494,13 @@
     "url": "https://helpdesk.magnustech.net",
     "icon": "https://icons.duckduckgo.com/ip3/helpdesk.magnustech.net.ico",
     "slug": "helpdesk-magnustech",
-    "status": "up",
+    "status": "down",
     "uptime": "94.55%",
-    "uptimeDay": "13.42%",
-    "uptimeWeek": "22.11%",
-    "uptimeMonth": "42.67%",
+    "uptimeDay": "42.97%",
+    "uptimeWeek": "26.87%",
+    "uptimeMonth": "43.25%",
     "uptimeYear": "88.69%",
-    "time": 615,
+    "time": 616,
     "timeDay": 512,
     "timeWeek": 488,
     "timeMonth": 581,
@@ -584,7 +582,7 @@
       "2026-11-24": 1440,
       "2026-11-27": 1027,
       "2026-11-26": 1284,
-      "2026-11-28": 511
+      "2026-11-28": 516
     }
   },
   {
@@ -592,11 +590,11 @@
     "url": "https://helpdesk.phlox.me",
     "icon": "https://icons.duckduckgo.com/ip3/helpdesk.phlox.me.ico",
     "slug": "helpdesk-phlox",
-    "status": "up",
+    "status": "down",
     "uptime": "96.20%",
-    "uptimeDay": "14.10%",
-    "uptimeWeek": "22.40%",
-    "uptimeMonth": "39.20%",
+    "uptimeDay": "43.64%",
+    "uptimeWeek": "27.21%",
+    "uptimeMonth": "39.77%",
     "uptimeYear": "92.39%",
     "time": 729,
     "timeDay": 595,
@@ -662,7 +660,7 @@
       "2026-11-24": 1440,
       "2026-11-27": 1022,
       "2026-11-26": 1279,
-      "2026-11-28": 507
+      "2026-11-28": 508
     }
   }
 ]
